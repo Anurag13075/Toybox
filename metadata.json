@@ -1,0 +1,6 @@
+{
+  "name": "TOYBOX: RC RUSH",
+  "description": "High-speed miniature 3D RC arcade racing across Sunshine Valley Grand Prix with hop-and-drift mini-turbos, RC Flow combos, jump ramps, 6 customizable RC vehicles, and 7 game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

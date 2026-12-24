@@ -1,0 +1,735 @@
+# TOYBOX: RC RUSH — PROJECT MASTERPIECE
+## RADICAL AAA-INSPIRED QUALITY RECONSTRUCTION
+
+The current implementation is nowhere near the expected quality.
+
+I provided extraordinary visual reference images showing a beautifully handcrafted miniature RC racing world. What you have delivered instead resembles a basic procedural 3D programming demonstration.
+
+You have implemented the objects described in the references, but you have failed to reproduce their artistic quality, atmosphere, complexity, visual composition and craftsmanship.
+
+A sphere on a cylinder is not a beautiful tree.
+
+A green plane is not a beautiful landscape.
+
+A blue rectangle is not a waterfall.
+
+A collection of boxes with wheels is not a professionally designed RC vehicle.
+
+A collection of basic UI panels is not a premium racing game interface.
+
+Implementing every requested feature means absolutely nothing if the actual experience remains mediocre.
+
+This iteration must represent a fundamental transformation of the entire game.
+
+# 1. ABSOLUTE FREEDOM — USE ANYTHING AND EVERYTHING
+
+I am explicitly granting you complete creative, architectural and technical freedom.
+
+You are authorized to use any available technology, engine, framework, programming language, rendering system, AI capability, development tool, agent skill, MCP server, external resource or asset creation pipeline that can genuinely improve this game.
+
+You may use Three.js, Babylon.js, Unity, Unreal Engine, Godot, PlayCanvas, Blender, WebGPU, WebGL, custom shaders, custom physics engines or anything else suitable.
+
+You can combine technologies.
+
+You can completely replace the existing rendering system.
+
+You can rewrite the entire project.
+
+You can discard the existing assets.
+
+You can research and utilize commercially compatible open-source implementations.
+
+You can generate original textures, models, illustrations, animations, music and sound effects using available AI capabilities.
+
+You can create sophisticated asset-generation pipelines.
+
+You can redesign every system from scratch.
+
+There are no arbitrary restrictions on the number of files, lines of code, assets or development iterations.
+
+Do not artificially limit yourself to whatever is easiest to implement.
+
+However, verify that your chosen technologies can actually produce a deployable browser game within your available environment. If an external engine or tool is unavailable, find the strongest practical alternative instead of pretending to have used it.
+
+I am giving you freedom over the implementation, not freedom to compromise the final quality.
+
+**The existing implementation is not sacred. Replace whatever prevents you from achieving greatness.**
+
+# 2. STOP BUILDING PROGRAMMER ART
+
+The fundamental problem with the current game is programmer art.
+
+Immediately audit every visible asset.
+
+Remove or substantially redesign:
+
+- Primitive spherical trees.
+- Cylindrical tree trunks without meaningful details.
+- Triangular mountain geometry.
+- Plain green terrain.
+- Simplistic geometric flowers.
+- Primitive castle structures.
+- Flat blue water surfaces.
+- Basic wooden barriers.
+- Block-shaped vehicles.
+- Generic clouds.
+- Repetitive procedural environmental objects.
+- Simplistic lighting.
+- Artificially uniform materials.
+
+Do not disguise these problems using bloom, saturation, fog or particles.
+
+Replace low-quality geometry with actual artistically designed assets.
+
+Use detailed, optimized 3D models with consistent visual styling.
+
+If you have access to appropriate asset libraries, use them.
+
+If you have access to image generation, generate textures and art resources.
+
+If you have access to Blender or procedural modeling capabilities, create sophisticated models with meaningful silhouettes and material separation.
+
+The game must look artist-designed, not algorithmically assembled.
+
+# 3. ESTABLISH THE FINAL ART DIRECTION
+
+Create an original artistic style called **Handcrafted Miniature Paradise**.
+
+Imagine a world-class miniature racing diorama constructed by professional model makers and brought to life through modern real-time rendering.
+
+The visual identity should feel like a combination of:
+
+- The environmental beauty of Mario Kart 8 Deluxe.
+- The miniature vehicle craftsmanship of Hot Wheels Unleashed.
+- The racing excitement of Trackmania.
+- The joyful atmosphere of Forza Horizon.
+- The handcrafted charm of miniature model villages.
+- The expressive visual storytelling of premium animated films.
+
+Do not directly copy existing intellectual property.
+
+Create an original identity using these quality principles.
+
+The world should feel tactile, colorful, warm, joyful and alive.
+
+Make it a place players would enjoy exploring even if they were not racing.
+
+# 4. BUILD AN ENTIRELY NEW FLAGSHIP WORLD
+
+Create **SUNSHINE VALLEY — THE MINIATURE RACING PARADISE**.
+
+Do not create another empty circular road surrounded by random trees.
+
+Build an extraordinary, geographically coherent miniature racing world with a beautiful visual journey.
+
+Include lush rolling hills, flower-covered valleys, scenic rivers, wooden villages, miniature castles, giant trees, waterfalls, countryside farms, elevated bridges and breathtaking distant scenery.
+
+Compose the landscape deliberately.
+
+Every section should have:
+
+- A recognizable visual identity.
+- A memorable landmark.
+- A distinct racing challenge.
+- Beautiful environmental composition.
+- Meaningful elevation changes.
+- A strong sense of miniature scale.
+
+Create depth using foreground vegetation, detailed trackside environments, distant landmarks and atmospheric scenery.
+
+Never allow the environment to look like an empty procedural plane.
+
+# 5. CREATE THE MOST BEAUTIFUL SKY POSSIBLE
+
+The sky is one of the most important elements of this game's visual identity.
+
+Create an extraordinary bright daytime sky featuring:
+
+- A rich, natural blue gradient.
+- Large, beautifully shaped white cumulus clouds.
+- Soft sunlight illuminating cloud edges.
+- Atmospheric perspective.
+- Beautiful distant horizons.
+- Subtle environmental haze.
+- Natural sky reflections.
+- Carefully controlled sun direction.
+
+Do not create clouds using several plain white spheres.
+
+Use a high-quality skybox, atmospheric shader, generated cloud textures or another efficient professional rendering approach.
+
+The sky must communicate the beauty of a perfect summer afternoon.
+
+Players should see beautiful scenery and expansive skies throughout the race.
+
+# 6. RECONSTRUCT THE TERRAIN AND VEGETATION
+
+The current terrain is unacceptable.
+
+Build natural, beautifully sculpted miniature geography.
+
+Introduce rolling slopes, small valleys, rocky formations, elevated pathways, grassy embankments and carefully composed terrain transitions.
+
+Use layered terrain materials featuring grass, soil, gravel, stone and sand.
+
+Add believable variation through color, normal maps and texture blending.
+
+Create visually rich vegetation:
+
+- Trees with detailed trunks and layered foliage.
+- Different tree species and silhouettes.
+- Bushes and shaped hedges.
+- Dense flower gardens.
+- Sunflowers.
+- Wildflowers.
+- Ferns.
+- Ground-cover plants.
+- Beautiful grass near the racing track.
+- Ivy growing along stone and wooden structures.
+
+Use instancing, foliage cards, texture atlases and level-of-detail systems to maintain performance.
+
+Do not sacrifice artistic quality simply because the vegetation is procedurally generated.
+
+Procedural generation must produce convincing, artistically controlled results.
+
+# 7. BUILD EXTRAORDINARY TRACKSIDE LANDMARKS
+
+Replace simplistic structures with beautifully designed miniature architecture.
+
+Create memorable locations such as:
+
+**The Grand Treehouse**
+
+A magnificent ancient tree surrounded by wooden treehouses, hanging lanterns, racing flags, rope bridges and elevated spectator platforms.
+
+**Crystal Creek**
+
+A beautifully rendered river flowing beneath wooden and stone bridges, surrounded by rocks, flowers, water lilies and miniature watermills.
+
+**Castle Summit**
+
+A spectacular miniature castle featuring detailed stonework, colorful rooftops, flags, windows, archways, courtyards and winding mountain roads.
+
+**Windmill Meadows**
+
+Rolling hills covered in wildflowers, beautiful windmills, tiny farmhouses and scenic winding roads.
+
+**The Racing Festival**
+
+A vibrant championship village containing miniature racing garages, grandstands, food stalls, tents, animated spectators, trophy displays and professional starting gates.
+
+**Skyway Circuit**
+
+A breathtaking elevated track section passing above the valley, through spectacular bridges, banked corners and carefully designed jumps.
+
+These landmarks must be designed as actual parts of the racing experience.
+
+They are not decorative objects randomly placed beside the road.
+
+# 8. MAKE THE WATER LOOK BEAUTIFUL
+
+Replace all simplistic water geometry.
+
+Create a beautiful miniature water system featuring flowing streams, reflective ponds, waterfalls and river rapids.
+
+Implement appropriate visual techniques for:
+
+- Water movement.
+- Surface normals.
+- Reflections.
+- Sunlight highlights.
+- Foam.
+- Waterfall animation.
+- Mist.
+- Riverbank transitions.
+- Transparent shallow water where appropriate.
+
+Waterfalls must feel like actual cascading water.
+
+Use efficient shaders, animated textures, particles and baked visual elements where necessary.
+
+The river should become one of the world's most memorable features.
+
+# 9. COMPLETELY REBUILD THE RC VEHICLES
+
+The cars currently resemble primitive construction toys.
+
+Create exceptionally beautiful miniature RC racing vehicles.
+
+Study actual high-end RC buggy designs.
+
+Each vehicle must feature:
+
+- Professionally shaped bodywork.
+- Distinctive aerodynamic silhouettes.
+- Visible mechanical chassis.
+- Suspension arms.
+- Detailed shock absorbers.
+- Coiled springs.
+- Proper wheel axles.
+- Realistic miniature rubber tires.
+- Detailed tire tread.
+- Beautiful wheel rims.
+- Racing spoilers.
+- RC antennas.
+- Headlights and brake lights.
+- Professionally designed racing liveries.
+- Plastic, rubber and metallic materials.
+- Subtle surface wear.
+
+Use appropriate 3D models rather than assembling the entire vehicle from cubes.
+
+Create visually distinct buggy, drift, rally, off-road and stunt vehicles.
+
+Preserve the battery mascot only if it enhances the visual identity. Otherwise, redesign it or use realistic miniature RC cars without visible drivers.
+
+The vehicles must look beautiful from every camera angle, especially in close-up garage views.
+
+# 10. ENGINEER EXCEPTIONAL VEHICLE HANDLING
+
+The most beautiful racing game in the world is worthless if driving feels terrible.
+
+Audit the entire existing vehicle controller.
+
+Implement convincing arcade RC physics with responsive acceleration, braking, steering, traction, drifting, suspension, weight transfer, jump behavior and recovery.
+
+Fix any issues involving:
+
+- Vehicles getting stuck against barriers.
+- Unnatural collisions.
+- Unstable steering.
+- Vehicles sliding without meaningful control.
+- Incorrect boost rewards.
+- Unresponsive acceleration.
+- Poor landing behavior.
+- AI opponents colliding unnecessarily.
+- Incorrect race positions.
+- Invalid checkpoint or lap progression.
+
+Test the actual behavior rather than assuming these systems function correctly.
+
+The current screenshot appears to show a car against a barrier while receiving a Flow turbo reward. Investigate whether this is a gameplay bug.
+
+Flow rewards must be earned through genuine driving skill, not exploiting collision or movement states.
+
+Ensure that the player can quickly recover from crashes.
+
+Make every vehicle feel responsive, agile, mechanical and satisfying.
+
+# 11. INVENT A DISTINCTIVE RACING EXPERIENCE
+
+Do not create another ordinary racing game where players simply complete three laps.
+
+Develop a signature system called **THE LIVING CIRCUIT**.
+
+The racing world should evolve during each lap.
+
+Introduce carefully designed environmental interactions:
+
+- A miniature train temporarily crossing a shortcut.
+- A wooden drawbridge opening an alternate route.
+- Garden sprinklers changing surface grip.
+- Windmill-powered mechanisms activating boost sections.
+- Moving stunt platforms.
+- Optional hidden shortcuts.
+- Dynamic racing routes.
+- Interactive trackside objects.
+- Environmental changes that create fresh racing decisions.
+
+Make these mechanics readable, fair and predictable enough for players to master.
+
+Combine them with the RC FLOW system, where clean drifting, perfect landings, skilled overtaking and uninterrupted driving build turbo energy.
+
+Create exciting sequences in which players chain multiple driving techniques together.
+
+Players should constantly discover better ways to complete the circuit.
+
+The game must have its own identity beyond beautiful graphics.
+
+# 12. CREATE PROFESSIONAL RACING CIRCUITS
+
+The existing roads look like ordinary procedural highways.
+
+Completely rethink track design.
+
+A premium circuit should feature:
+
+- Detailed asphalt materials.
+- Subtle tire marks.
+- Believable road edges.
+- Beautiful racing curbs.
+- Proper track barriers.
+- Professional racing signage.
+- Starting grids.
+- Braking markers.
+- Banked corners.
+- Fast straights.
+- Technical sections.
+- Carefully designed jumps.
+- Multiple racing lines.
+- Meaningful shortcuts.
+- Scenic bridges.
+- Elevation changes.
+- Beautiful tunnels.
+
+Remove ordinary highway-style lane markings wherever they undermine the miniature racing identity.
+
+Use recognizable visual landmarks to communicate upcoming turns.
+
+Design every section around an intended driving experience.
+
+The track should be enjoyable even without AI opponents.
+
+# 13. COMPLETELY REBUILD THE CAMERA
+
+The current camera makes the car look small, unimpressive and disconnected from the environment.
+
+Create an exceptional adaptive racing camera.
+
+The default camera should sit relatively close behind the vehicle, showcasing its detailed bodywork, suspension, wheels and racing movement while preserving sufficient visibility of the upcoming track.
+
+Implement:
+
+- Smooth follow behavior.
+- Speed-dependent camera distance.
+- Carefully tuned field of view.
+- Subtle corner banking.
+- Dynamic drift framing.
+- Beautiful jump tracking.
+- Camera collision prevention.
+- Smooth landing transitions.
+- Cinematic boost feedback.
+
+Avoid excessive camera shake and motion blur.
+
+Create alternative camera modes, including close chase, far chase and cinematic miniature overview.
+
+Study actual racing game camera behavior.
+
+The default gameplay camera must itself produce beautiful screenshots.
+
+# 14. REBUILD THE ENTIRE UI AND UX
+
+The existing interface is functional but visually generic.
+
+Replace the dashboard-style collection of rectangular panels with a genuinely premium racing-game presentation.
+
+Create a cohesive visual language using bold racing typography, expressive illustrations, premium vehicle imagery, dark navy surfaces, clean white text, championship gold and carefully controlled cyan accents.
+
+The UI should have personality and craftsmanship.
+
+## Main Menu
+
+Create a full-screen interactive 3D menu featuring the selected RC car prominently displayed within a beautiful racing festival environment.
+
+Use cinematic composition.
+
+Include a large, beautifully designed racing logo.
+
+Present a small number of clear primary actions.
+
+Make the interface feel like the opening screen of a commercial racing game.
+
+Do not cover the beautiful environment with an oversized configuration dashboard.
+
+## Track Selection
+
+Create beautiful illustrated or rendered track previews.
+
+Show each circuit's unique scenery, difficulty and race characteristics.
+
+## Garage
+
+Create a premium interactive 3D showroom.
+
+Allow the player to rotate the car, inspect its details, change paint, select wheels, customize decals and view handling characteristics.
+
+The garage should be visually exceptional.
+
+## Gameplay HUD
+
+Reconstruct the HUD from scratch.
+
+Keep it elegant, compact and readable.
+
+Display only necessary information:
+
+- Race position.
+- Lap count.
+- Timer.
+- Minimap.
+- Speedometer.
+- Flow and boost meter.
+
+Use proper typography, illustrated icons, animated gauges, satisfying transitions and restrained visual effects.
+
+Do not permanently display the large game logo during active races.
+
+Do not repeatedly interrupt gameplay with large notifications.
+
+## Race Results
+
+Create a spectacular championship presentation featuring trophies, vehicle poses, confetti, lap records, finishing position and immediate replay options.
+
+Every interface screen must belong to the same premium visual identity.
+
+# 15. CREATE SPECTACULAR GAME FEEL
+
+Every interaction should feel satisfying.
+
+Implement coordinated visual, physical and audio feedback for:
+
+- Acceleration.
+- Turbo activation.
+- Drifting.
+- Overtaking.
+- Jumping.
+- Landing.
+- Suspension movement.
+- Surface changes.
+- Collisions.
+- Race victories.
+
+Use realistic wheel rotation, tire smoke, dust, skid marks, boost trails, moving suspension and carefully controlled camera effects.
+
+Create believable miniature electric motor audio.
+
+Make the motor pitch respond naturally to acceleration and vehicle speed.
+
+Add racing music, cheering spectators, birds, flowing water and beautiful environmental ambience.
+
+Do not use excessive generic glowing effects as a substitute for actual game feel.
+
+# 16. REBUILD LIGHTING AND MATERIALS
+
+Flat lighting is one of the primary reasons the current game looks like a prototype.
+
+Create a coherent physically inspired lighting system.
+
+Use warm sunlight, cool sky illumination, believable shadows, ambient occlusion, beautiful material highlights and natural color grading.
+
+Give every major material its own visual character:
+
+- Glossy vehicle plastic.
+- Textured rubber.
+- Painted metal.
+- Natural wood.
+- Rough stone.
+- Detailed asphalt.
+- Soft vegetation.
+- Reflective water.
+
+Use baked lighting and precomputed environmental shading wherever appropriate.
+
+Reserve expensive real-time effects for elements where they genuinely matter.
+
+Do not simply increase bloom or saturation.
+
+Beautiful lighting requires composition, material contrast, shadow depth and color balance.
+
+# 17. CREATE A WORLD THAT FEELS ALIVE
+
+Introduce charming miniature details throughout the racing world.
+
+Create animated toy spectators, moving trains, rotating windmills, fluttering flags, drifting clouds, butterflies, waterwheels, floating rubber ducks, moving leaves, garden sprinklers and celebratory confetti.
+
+Use lightweight animation systems.
+
+Make trackside characters respond to racing events.
+
+Create small environmental discoveries that make players smile.
+
+The world must feel like a miniature civilization holding its greatest annual racing championship.
+
+# 18. USE PROFESSIONAL ASSETS AND REAL RESEARCH
+
+Research the internet extensively before deciding that every model must be procedurally constructed.
+
+Investigate suitable legally distributable assets, high-quality vehicle models, stylized vegetation packs, miniature architecture, terrain materials, cloud textures, water shaders and racing systems.
+
+Study professional game development documentation, racing physics implementations, environment art breakdowns, vehicle modeling techniques and rendering optimization.
+
+Use the strongest relevant resources you can legitimately access.
+
+Maintain proper license and attribution information.
+
+Generate original assets when suitable existing assets cannot be found.
+
+Never use unauthorized copyrighted game assets.
+
+Do not merely claim to have researched or generated assets. Actually incorporate useful results into the project.
+
+# 19. BUILD ONE MASTERPIECE BEFORE EXPANDING
+
+Stop prioritizing the number of game modes.
+
+The current game already presents numerous modes, but the central experience is not sufficiently polished.
+
+Temporarily deprioritize unnecessary additional features.
+
+Your immediate goal is:
+
+- One extraordinarily beautiful flagship racing world.
+- One exceptionally polished complete racing circuit.
+- Four professionally designed RC cars.
+- Excellent vehicle physics.
+- Intelligent racing opponents.
+- A premium main menu.
+- A beautiful, functional racing HUD.
+- A complete race and results experience.
+- Reliable replay functionality.
+
+Only expand after this foundation reaches an exceptional standard.
+
+Do not confuse content quantity with production quality.
+
+# 20. KEEP THE GAME BEAUTIFUL AND FAST
+
+The game must remain browser-compatible and playable on ordinary laptops with integrated graphics and 8 GB RAM.
+
+Do not blindly implement computationally expensive effects.
+
+Use professional optimization strategies including instanced rendering, optimized GLTF models, compressed textures, vegetation batching, baked lighting, efficient water shaders, level-of-detail models, distance culling, object pooling and dynamic resolution scaling.
+
+Create multiple graphics presets.
+
+Optimize the asset-loading process.
+
+Target stable 30 FPS on supported low-end machines and 60 FPS on more capable hardware.
+
+Measure performance where testing is available.
+
+Report what was actually measured and on which hardware or browser.
+
+Do not claim performance targets have been achieved without evidence.
+
+# 21. IMPLEMENT A VISUAL QUALITY VERIFICATION LOOP
+
+This is mandatory.
+
+Before declaring any iteration complete, capture actual gameplay screenshots from the running game.
+
+Compare them directly against the attached visual references.
+
+Examine the difference in:
+
+- Vehicle modeling.
+- Environmental richness.
+- Tree quality.
+- Terrain quality.
+- Sky quality.
+- Lighting.
+- Shadow depth.
+- Material detail.
+- Track composition.
+- Camera perspective.
+- Visual scale.
+- UI craftsmanship.
+- Overall atmosphere.
+
+Identify the most noticeable shortcomings.
+
+Fix them.
+
+Capture another screenshot.
+
+Repeat the evaluation.
+
+Do not consider the game complete merely because the code compiles.
+
+Do not consider the game complete merely because the mechanics exist.
+
+Do not consider the game complete merely because automated tests pass.
+
+Do not present generated concept artwork as screenshots of the actual implemented game.
+
+The actual rendered game is the only meaningful evidence of visual progress.
+
+# 22. PROFESSIONAL COMPLETION CRITERIA
+
+The game should not be considered finished until the following conditions have been meaningfully addressed:
+
+The cars look like professionally designed miniature RC vehicles.
+
+The environment looks handcrafted rather than randomly generated.
+
+The sky is exceptionally beautiful.
+
+The landscape contains memorable landmarks and meaningful visual depth.
+
+The racing track feels professionally constructed.
+
+The camera communicates speed and miniature scale.
+
+The controls feel responsive and satisfying.
+
+The AI opponents provide engaging competition.
+
+The player can complete races without broken progression.
+
+The interface looks like a premium racing game.
+
+The audio enhances the gameplay.
+
+The game loads reliably.
+
+The game performs acceptably on its intended hardware.
+
+The actual playable experience is suitable for recording an impressive gameplay trailer.
+
+The game is prepared for applicable CrazyGames technical requirements.
+
+Any remaining shortcomings or unverified requirements must be reported honestly.
+
+# 23. FINAL CREATIVE DIRECTIVE
+
+You have my complete permission to think beyond every instruction in this document.
+
+You are not required to preserve the existing implementation.
+
+You are not required to use the existing technology.
+
+You are not required to preserve the existing assets, camera, UI, physics, world or architecture.
+
+You are required to preserve the fundamental vision of an extraordinarily beautiful and enjoyable miniature RC racing game.
+
+Do not respond with another description of what you intend to build.
+
+Do not provide another roadmap without implementing it.
+
+Do not perform superficial cosmetic changes and present them as a massive transformation.
+
+Use your strongest available reasoning, artistic judgment, technical intelligence and creative capabilities.
+
+Use every legitimate resource and tool that can meaningfully improve the project.
+
+Make bold decisions.
+
+Replace mediocre systems.
+
+Challenge your own implementation.
+
+Build. Play. Inspect. Criticize. Improve.
+
+Continue iterating within your available execution capabilities.
+
+I want the actual playable game to make the existing screenshots look like they belong to an entirely different generation of game development.
+
+I want the beauty of a premium animated miniature world combined with the excitement of an outstanding arcade racing game.
+
+I want a game that people click because it looks beautiful, continue playing because it feels incredible and return to because it is genuinely enjoyable.
+
+**NO MORE PROGRAMMER ART.**
+
+**NO MORE GENERIC PROCEDURAL WORLDS.**
+
+**NO MORE SUPERFICIAL UPGRADES.**
+
+**NO MORE MEDIOCRE VISUALS DISGUISED AS COMPLETED FEATURES.**
+
+**FULL CREATIVE FREEDOM. FULL TECHNICAL FREEDOM. EXTRAORDINARY CRAFTSMANSHIP.**
+
+Make TOYBOX: RC RUSH the most beautiful, charming, satisfying and memorable miniature racing game you are capable of producing.
+
+Begin the actual reconstruction now.

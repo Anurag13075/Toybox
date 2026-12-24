@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    background-color: #0b1834;
+    color: #f8fafc;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-racing {
+  font-family: 'Chakra Petch', 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.font-mono-hud {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.rc-panel {
+  background-color: rgba(11, 24, 52, 0.9);
+  border: 2px solid rgba(56, 189, 248, 0.35);
+  box-shadow: 0 12px 28px rgba(4, 10, 26, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.rc-plaque {
+  background-color: rgba(12, 27, 58, 0.92);
+  border: 2px solid rgba(125, 211, 252, 0.38);
+  box-shadow: 0 6px 18px rgba(4, 10, 24, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.rc-btn-primary {
+  background: linear-gradient(180deg, #fde047 0%, #facc15 55%, #eab308 100%);
+  color: #0b1834;
+  border: 2px solid #fef9c3;
+  box-shadow: 0 6px 0 #a16207, 0 10px 22px rgba(0, 0, 0, 0.45);
+  transition: transform 100ms ease, filter 120ms ease;
+}
+
+.rc-btn-primary:hover {
+  filter: brightness(1.06);
+}
+
+.rc-btn-primary:active {
+  transform: translateY(2px);
+}
+
+.rc-btn-navy {
+  background-color: rgba(14, 33, 72, 0.92);
+  color: #f8fafc;
+  border: 2px solid rgba(56, 189, 248, 0.42);
+  box-shadow: 0 4px 14px rgba(4, 10, 26, 0.45);
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.rc-btn-navy:hover {
+  background-color: rgba(23, 49, 102, 0.96);
+  border-color: rgba(250, 204, 21, 0.8);
+}
